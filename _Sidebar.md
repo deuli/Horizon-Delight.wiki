@@ -1,6 +1,6 @@
-[Home](https://github.com/deuli/Horizon-Delight/wiki)
+# [Home](https://github.com/deuli/Horizon-Delight/wiki)
 
-# Items
+## Items
 * [Tomatonator](https://github.com/deuli/Horizon-Delight/wiki/Tomatonator)
 * [Pickle Pounder](https://github.com/deuli/Horizon-Delight/wiki/Pickle-Pounder)
 * [Saturn Burger](https://github.com/deuli/Horizon-Delight/wiki/Saturn-Burger)
