@@ -11,3 +11,10 @@ Due to the sheer amount of mods that **Horizon Delight** uses, some food items m
 - NONE: The item is always loaded, but may receive a different recipe if certain mods are absent.
 - SOFT: The item won't show up in the creative menu and won't have any recipes if their required mods are absent. They are still in the game however and can be made obtainable through data pack or mods like KubeJS.
 - HARD: These items won't be loaded at all if their dependency is absent as they require code from the mod itself.
+
+# Items
+
+* [Tomatonator](https://github.com/deuli/Horizon-Delight/wiki/Tomatonator)
+* [Pickle Pounder](https://github.com/deuli/Horizon-Delight/wiki/Pickle-Pounder)
+* [Saturn Burger](https://github.com/deuli/Horizon-Delight/wiki/Saturn-Burger)
+* [Lily Pad Burger](https://github.com/deuli/Horizon-Delight/wiki/Lily-Pad-Burger)
