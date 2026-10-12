@@ -11,7 +11,7 @@
     </tr>
 </table>
 
-Replenishes 10 hunger and 12 saturation.
+Replenishes 10 hunger and 8 saturation.
 
 # Recipe
 ![Tomatonator Recipe](https://cdn.imgchest.com/files/52fe83af1993.png)
