@@ -28,6 +28,8 @@ Due to the sheer amount of mods that **Horizon Delight** uses, some food items m
 * [Dragon Fruit Brew](https://github.com/deuli/Horizon-Delight/wiki/Dragon-Fruit-Brew)
 * [Fruit Bowl](https://github.com/deuli/Horizon-Delight/wiki/Fruit-Bowl)
 * [Oasis Bubble Tea](https://github.com/deuli/Horizon-Delight/wiki/Oasis-Bubble-Tea)
+* [Gloopti Burger](https://github.com/deuli/Horizon-Delight/wiki/Gloopti-Burger)
+* [Goop Burger](https://github.com/deuli/Horizon-Delight/wiki/Goop-Burger)
 
 ## Hard
 * [Chocolate Ice Cream](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Ice-Cream)
