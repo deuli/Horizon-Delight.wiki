@@ -30,9 +30,28 @@ Due to the sheer amount of mods that **Horizon Delight** uses, some food items m
 * [Oasis Bubble Tea](https://github.com/deuli/Horizon-Delight/wiki/Oasis-Bubble-Tea)
 * [Gloopti Burger](https://github.com/deuli/Horizon-Delight/wiki/Gloopti-Burger)
 * [Goop Burger](https://github.com/deuli/Horizon-Delight/wiki/Goop-Burger)
+* [Chilian Roast](https://github.com/deuli/Horizon-Delight/wiki/Chilian-Roast)
+* [Mixed Skewer](https://github.com/deuli/Horizon-Delight/wiki/Mixed-Skewer)
+* [Pot of Pain](https://github.com/deuli/Horizon-Delight/wiki/Pot-of-Pain)
+* [Dwarf Blossom Tea](https://github.com/deuli/Horizon-Delight/wiki/Dwarf-Blossom-Tea)
+* [Dunce Drumstick](https://github.com/deuli/Horizon-Delight/wiki/Dunce-Drumstick)
+* [Glow Cone](https://github.com/deuli/Horizon-Delight/wiki/Glow-Cone)
 
 ## Hard
 * [Chocolate Ice Cream](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Ice-Cream)
 * [Chocolate Milkshake](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Milkshake)
 * [Chocolate Ice Cream Block](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Ice-Cream-Block)
 * [Chocolate Cake](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Cake)
+* [Bratwurst Beer](https://github.com/deuli/Horizon-Delight/wiki/Bratwurst-Beer)
+* [Pome Haze](https://github.com/deuli/Horizon-Delight/wiki/Pome-Haze)
+* [Nomelspark](https://github.com/deuli/Horizon-Delight/wiki/Nomelspark)
+* [Floral Beertini](https://github.com/deuli/Horizon-Delight/wiki/Floral)
+* [Edan Cheese](https://github.com/deuli/Horizon-Delight/wiki/Edan-Cheese)
+* [Shulk Stout](https://github.com/deuli/Horizon-Delight/wiki/Shulk-Stout)
+
+# Effects
+
+* [Liquid Strength](https://github.com/deuli/Horizon-Delight/wiki/Liquid-Strength)
+* [Glimmersight](https://github.com/deuli/Horizon-Delight/wiki/Glimmersight)
+* [Bug Sized](https://github.com/deuli/Horizon-Delight/wiki/Bug-Sized)
+* [Snow Storm](https://github.com/deuli/Horizon-Delight/wiki/Snow-Storm)
