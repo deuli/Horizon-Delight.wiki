@@ -88,6 +88,7 @@ Other feature **Horizon Delight** includes are:
     - Lily Pad Burger
     - Brezel
     - Francesinha
+    - Gloopti Burger
 - Average_Crafter
   - Concept for Brezel
   - Concept and texture for Dunce™ Drumstick
