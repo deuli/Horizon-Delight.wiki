@@ -1,15 +1,11 @@
-![Brezel](https://cdn.imgchest.com/files/eab35ad863f7.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
         <td>NONE</td>
     </tr>
-    <tr>
-        <th>Mod Requirements</th>
-        <td>None</td>
-    </tr>
 </table>
+
+![Brezel](https://cdn.imgchest.com/files/eab35ad863f7.png)
 
 Is able to deal damage and applies Charm for 3 seconds if [End's Phantasm](https://www.curseforge.com/minecraft/mc-mods/phantasm) is installed, otherwise [Slowness](https://minecraft.wiki/w/Slowness) 5, for 3 seconds to the target hit.
 
