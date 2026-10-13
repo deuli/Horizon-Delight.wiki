@@ -15,3 +15,7 @@ Can be fed to a Happy Ghast to give them [Snow Storm](https://github.com/deuli/H
 
 # Recipe
 ![Glow Cone Recipe](https://cdn.imgchest.com/files/d76da22d221a.png)
+
+# Development
+
+The list of mobs this item can be given to can be extended by adding the mob to the `horizondelight:glow_cone_users` entity type tag.
