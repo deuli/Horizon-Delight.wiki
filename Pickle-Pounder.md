@@ -1,15 +1,11 @@
-![Pickle Pounder](https://cdn.imgchest.com/files/ff73345d41b8.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
         <td>NONE</td>
     </tr>
-    <tr>
-        <th>Mod Requirements</th>
-        <td>None</td>
-    </tr>
 </table>
+
+![Pickle Pounder](https://cdn.imgchest.com/files/ff73345d41b8.png)
 
 Replenishes 10 hunger and 6 saturation.
 
