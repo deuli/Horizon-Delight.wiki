@@ -1,15 +1,11 @@
-![Francesinha](https://cdn.imgchest.com/files/33a9d61402d6.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
         <td>NONE</td>
     </tr>
-    <tr>
-        <th>Mod Requirements</th>
-        <td>None</td>
-    </tr>
 </table>
+
+![Francesinha](https://cdn.imgchest.com/files/33a9d61402d6.png)
 
 Fully replenishes hunger and saturation when consumed.
 
