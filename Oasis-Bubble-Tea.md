@@ -1,5 +1,3 @@
-![Oasis Bubble Tea Jug](https://cdn.imgchest.com/files/bbaab060944a.png) ![Oasis Bubble Tea](https://cdn.imgchest.com/files/ad2f9a9cc29b.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
@@ -10,6 +8,8 @@
         <td><a href="https://www.curseforge.com/minecraft/mc-mods/atmospheric">Atmospheric</a></td>
     </tr>
 </table>
+
+![Oasis Bubble Tea Jug](https://cdn.imgchest.com/files/bbaab060944a.png) ![Oasis Bubble Tea](https://cdn.imgchest.com/files/ad2f9a9cc29b.png)
 
 The jug replenishes 10 hunger and 5 saturation and applies [Spitting](https://teamabnormals.wiki.gg/wiki/Atmospheric#Status_effects) for 30 seconds and [Slowness](https://minecraft.wiki/w/Slowness) for 30 seconds upon consumption.
 
