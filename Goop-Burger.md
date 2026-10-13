@@ -13,7 +13,7 @@
     </tr>
 </table>
 
-![Goop Burger](https://cdn.imgchest.com/files/91d51410871b.png)
+![Goop Burger](https://cdn.imgchest.com/files/32fdddd29d92.png)
 
 It's too gross to even look at.
 
