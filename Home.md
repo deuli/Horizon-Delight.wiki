@@ -63,3 +63,35 @@ Other feature **Horizon Delight** includes are:
 * Allowing Ginger Dough from [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight) to be flattened using any item tagged with `c:tools/rolling_pin`
   * This adds compatability between [Ube's Delight](https://www.curseforge.com/minecraft/mc-mods/ubes-delight)'s rolling pins and [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight)
 * Replacing the Cinnamon Sticks from [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight)'s Cinnamon Bushes with [Expanded Delight](https://www.curseforge.com/minecraft/mc-mods/expanded-delight)'s Cinnamon Sticks
+
+# Credits
+- Saeheras
+  - Concept and textures for
+    - Rotten Tomatonator
+    - Bifrost Bisicle & Bifrost Unisicle
+    - Dragon Fruit Brew & Golden Dragon Fruit Brew
+    - Fruit Bowl
+    - Oasis Bubble Tea Jug, Oasis Bubble Tea, Shimmering Oasis Bubble Tea Jug & Shimmering Oasis Bubble Tea
+    - Chilan Roast
+    - Mixed Skewer
+    - Pot of Pain & Bucket of Pain
+    - Dwarf Blossom Tea
+    - Bratwurst Beer & Liquid Strength
+    - Pome Haze & Glimmersight
+    - Nomelspark
+    - Floral Beertini
+    - Shulk Stout
+  - Textures for
+    - Tomatonator
+    - Pickle Pounder
+    - Saturn Burger
+    - Lily Pad Burger
+    - Brezel
+    - Francesinha
+- Average_Crafter
+  - Concept for Brezel
+  - Concept and texture for Dunce™ Drumstick
+- EdanCheese
+  - Concept for Edan Cheese
+- Optimum_
+  - Concept for Gloopti Burger and Goop Burger
