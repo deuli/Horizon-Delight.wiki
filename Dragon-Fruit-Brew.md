@@ -1,5 +1,3 @@
-![Dragon Fruit Brew](https://cdn.imgchest.com/files/c0164170069d.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
@@ -10,6 +8,8 @@
         <td><a href="https://www.curseforge.com/minecraft/mc-mods/atmospheric">Atmospheric</a></td>
     </tr>
 </table>
+
+![Dragon Fruit Brew](https://cdn.imgchest.com/files/c0164170069d.png)
 
 Replenishes 1 hunger and 5 saturation.
 
