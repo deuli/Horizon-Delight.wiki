@@ -1,5 +1,3 @@
-![Chocolate Cake](https://cdn.imgchest.com/files/9e218275cebb.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
@@ -13,6 +11,8 @@
         </td>
     </tr>
 </table>
+
+![Chocolate Cake](https://cdn.imgchest.com/files/9e218275cebb.png)
 
 A cake variant made with [Create](https://www.curseforge.com/minecraft/mc-mods/create)'s chocolate instead.
 
