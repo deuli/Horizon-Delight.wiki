@@ -1,5 +1,3 @@
-![Chocolate Ice Cream Block](https://cdn.imgchest.com/files/ed4779d6938c.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
@@ -13,6 +11,8 @@
         </td>
     </tr>
 </table>
+
+![Chocolate Ice Cream Block](https://cdn.imgchest.com/files/ed4779d6938c.png)
 
 An ice cream block variant made with [Create](https://www.curseforge.com/minecraft/mc-mods/create)'s chocolate instead.
 
