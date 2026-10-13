@@ -1,15 +1,11 @@
-![Bifrost Bisicle](https://cdn.imgchest.com/files/5518fbedfd6c.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
         <td>NONE</td>
     </tr>
-    <tr>
-        <th>Mod Requirements</th>
-        <td>None</td>
-    </tr>
 </table>
+
+![Bifrost Bisicle](https://cdn.imgchest.com/files/5518fbedfd6c.png)
 
 Replenishes 4 hunger and 2 saturation.
 
