@@ -1,5 +1,3 @@
-![Chocolate Milkshake](https://cdn.imgchest.com/files/ef496d43c7cb.png)
-
 <table>
     <tr>
         <th>Load Requirement</th>
@@ -13,6 +11,8 @@
         </td>
     </tr>
 </table>
+
+![Chocolate Milkshake](https://cdn.imgchest.com/files/ef496d43c7cb.png)
 
 An milkshake variant made with [Create](https://www.curseforge.com/minecraft/mc-mods/create)'s chocolate instead.
 
