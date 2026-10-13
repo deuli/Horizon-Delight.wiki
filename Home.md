@@ -14,13 +14,22 @@ Due to the sheer amount of mods that **Horizon Delight** uses, some food items m
 
 # Items
 
+## None
 * [Tomatonator](https://github.com/deuli/Horizon-Delight/wiki/Tomatonator)
 * [Pickle Pounder](https://github.com/deuli/Horizon-Delight/wiki/Pickle-Pounder)
 * [Saturn Burger](https://github.com/deuli/Horizon-Delight/wiki/Saturn-Burger)
 * [Lily Pad Burger](https://github.com/deuli/Horizon-Delight/wiki/Lily-Pad-Burger)
 * [Rotten Tomatonator](https://github.com/deuli/Horizon-Delight/wiki/Rotten-Tomatonator)
 * [Bifrost Bisicle](https://github.com/deuli/Horizon-Delight/wiki/Bifrost-Bisicle)
+* [Brezel](https://github.com/deuli/Horizon-Delight/wiki/Brezel)
+* [Francesinha](https://github.com/deuli/Horizon-Delight/wiki/Francesinha)
+
+## Soft
 * [Dragon Fruit Brew](https://github.com/deuli/Horizon-Delight/wiki/Dragon-Fruit-Brew)
+* [Fruit Bowl](https://github.com/deuli/Horizon-Delight/wiki/Fruit-Bowl)
+* [Oasis Bubble Tea](https://github.com/deuli/Horizon-Delight/wiki/Oasis-Bubble-Tea)
+
+## Hard
 * [Chocolate Ice Cream](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Ice-Cream)
 * [Chocolate Milkshake](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Milkshake)
 * [Chocolate Ice Cream Block](https://github.com/deuli/Horizon-Delight/wiki/Chocolate-Ice-Cream-Block)
