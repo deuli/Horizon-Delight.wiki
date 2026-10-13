@@ -55,3 +55,11 @@ Due to the sheer amount of mods that **Horizon Delight** uses, some food items m
 * [Glimmersight](https://github.com/deuli/Horizon-Delight/wiki/Glimmersight)
 * [Bug Sized](https://github.com/deuli/Horizon-Delight/wiki/Bug-Sized)
 * [Snow Storm](https://github.com/deuli/Horizon-Delight/wiki/Snow-Storm)
+
+# Other
+
+Other feature **Horizon Delight** includes are:
+
+* Allowing Ginger Dough from [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight) to be flattened using any item tagged with `c:tools/rolling_pin`
+  * This adds compatability between [Ube's Delight](https://www.curseforge.com/minecraft/mc-mods/ubes-delight)'s rolling pins and [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight)
+* Replacing the Cinnamon Sticks from [Festive Delight](https://www.curseforge.com/minecraft/mc-mods/festive-delight)'s Cinnamon Bushes with [Expanded Delight](https://www.curseforge.com/minecraft/mc-mods/expanded-delight)'s Cinnamon Sticks
