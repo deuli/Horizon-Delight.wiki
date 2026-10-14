@@ -26,5 +26,5 @@ Turns into a glass bottle after consumption.
 # Recipes
 | With [My Nether's Delight](https://www.curseforge.com/minecraft/mc-mods/my-nethers-delight) | Without [My Nether's Delight](https://www.curseforge.com/minecraft/mc-mods/my-nethers-delight) |
 |---------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|
-| ![Francesinha Recipe](https://cdn.imgchest.com/files/45de8045403d.png)                      | ![Francesinha Alternative Recipe](https://cdn.imgchest.com/files/68ef2056e910.png)             |
+| ![Francesinha Recipe](https://cdn.imgchest.com/files/e1674a2ff988.png)                      | ![Francesinha Alternative Recipe](https://cdn.imgchest.com/files/8645d2e16e95.png)             |
 | ![Francesinha Sauce Recipe](https://cdn.imgchest.com/files/eb2a410db7eb.png)                | ![Francesinha Sauce Alternative Recipe](https://cdn.imgchest.com/files/3b498b165dc9.png)       |
