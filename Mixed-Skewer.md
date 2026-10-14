@@ -5,10 +5,7 @@
     </tr>
     <tr>
         <th>Mod Requirements</th>
-        <td>
-            <a href="https://www.curseforge.com/minecraft/mc-mods/rustic-delight">Rustic Delight</a> <br>
-            <a href="https://www.curseforge.com/minecraft/mc-mods/natures-spirit">Nature's Spirit</a>
-        </td>
+        <td><a href="https://www.curseforge.com/minecraft/mc-mods/natures-spirit">Nature's Spirit</a></td>
     </tr>
 </table>
 
