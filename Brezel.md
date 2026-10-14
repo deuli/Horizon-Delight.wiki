@@ -14,4 +14,4 @@ Can also be eaten to replenish 7 hunger and 10 saturation.
 # Recipe
 | With [Create Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition) | Without [Create Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition) |
 |-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| ![Brezel Recipe](https://cdn.imgchest.com/files/d3799f4b4daa.png)                             | ![Brezel Alternative Recipe](https://cdn.imgchest.com/files/5e9b7fc30abc.png)                    |
+| ![Brezel Recipe](https://cdn.imgchest.com/files/61fdfc6bc898.png)                             | ![Brezel Alternative Recipe](https://cdn.imgchest.com/files/d24cccaf1f61.png)                    |
