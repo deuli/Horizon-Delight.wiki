@@ -6,12 +6,11 @@
     <tr>
         <th>Mod Requirements</th>
         <td>
-<a href="https://www.curseforge.com/minecraft/mc-mods/my-nethers-delight">My Nether's Delight</a> <br>
-<a href="https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat">Brewery</a> <br>
-<a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon">Cobblemon</a> <br>
-<a href="https://www.curseforge.com/minecraft/mc-mods/natures-spirit">Nature's Spirit</a> <br>
-<a href="https://www.curseforge.com/minecraft/mc-mods/atmospheric">Atmospheric</a>
-</td>
+            <a href="https://www.curseforge.com/minecraft/mc-mods/my-nethers-delight">My Nether's Delight</a> <br>
+            <a href="https://www.curseforge.com/minecraft/mc-mods/lets-do-brewery-farm-charm-compat">Brewery</a> <br>
+            <a href="https://www.curseforge.com/minecraft/mc-mods/natures-spirit">Nature's Spirit</a> <br>
+            <a href="https://www.curseforge.com/minecraft/mc-mods/atmospheric">Atmospheric</a>
+        </td>
     </tr>
 </table>
 
@@ -38,6 +37,8 @@ Applies [Blindness](https://minecraft.wiki/w/Blindness) for 5 seconds, [Slowness
 Turns into a bucket after consumption.
 
 # Recipes
-![Pot of Pain Recipe](https://cdn.imgchest.com/files/2ba3845831e1.png)
+| With [Cobblemon](https://www.curseforge.com/minecraft/mc-mods/cobblemon) | Without [Cobblemon](https://www.curseforge.com/minecraft/mc-mods/cobblemon)        |
+|--------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| ![Pot of Pain Recipe](https://cdn.imgchest.com/files/2ba3845831e1.png)   | ![Pot of Pain Alternative Recipe](https://cdn.imgchest.com/files/b4903b922acf.png) |
 
 ![Bucket of Pain Recipe](https://cdn.imgchest.com/files/c5fd2f865518.png)
