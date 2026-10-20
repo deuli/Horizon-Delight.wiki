@@ -16,7 +16,7 @@
 * [Oasis Bubble Tea](https://github.com/deuli/Horizon-Delight/wiki/Oasis-Bubble-Tea)
 * [Gloopti Burger](https://github.com/deuli/Horizon-Delight/wiki/Gloopti-Burger)
 * [Goop Burger](https://github.com/deuli/Horizon-Delight/wiki/Goop-Burger)
-* [Chilian Roast](https://github.com/deuli/Horizon-Delight/wiki/Chilian-Roast)
+* [Chilan Roast](https://github.com/deuli/Horizon-Delight/wiki/Chilan-Roast)
 * [Pot of Pain](https://github.com/deuli/Horizon-Delight/wiki/Pot-of-Pain)
 * [Mixed Skewer](https://github.com/deuli/Horizon-Delight/wiki/Mixed-Skewer)
 * [Dwarf Blossom Tea](https://github.com/deuli/Horizon-Delight/wiki/Dwarf-Blossom-Tea)
