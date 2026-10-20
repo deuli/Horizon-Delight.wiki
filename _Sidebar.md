@@ -29,7 +29,7 @@
 * [Bratwurst Beer](https://github.com/deuli/Horizon-Delight/wiki/Bratwurst-Beer)
 * [Pome Haze](https://github.com/deuli/Horizon-Delight/wiki/Pome-Haze)
 * [Nomelspark](https://github.com/deuli/Horizon-Delight/wiki/Nomelspark)
-* [Floral Beertini](https://github.com/deuli/Horizon-Delight/wiki/Floral)
+* [Floral Beertini](https://github.com/deuli/Horizon-Delight/wiki/Floral-Beertini)
 * [Edan Cheese](https://github.com/deuli/Horizon-Delight/wiki/Edan-Cheese)
 * [Shulk Stout](https://github.com/deuli/Horizon-Delight/wiki/Shulk-Stout)
 
